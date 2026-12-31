@@ -32,15 +32,17 @@ RUN curl -LO https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/st
 # Helm
 RUN curl -fsSL https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash
 
-# .NET 10 SDK
+# .NET 10 and 11 SDK
 RUN curl -sSL https://dot.net/v1/dotnet-install.sh -o dotnet-install.sh && \
     chmod +x dotnet-install.sh && \
     ./dotnet-install.sh --channel 10.0 --install-dir /usr/share/dotnet && \
+    ./dotnet-install.sh --channel 11.0 --install-dir /usr/share/dotnet && \
     ln -s /usr/share/dotnet/dotnet /usr/bin/dotnet && \
     rm dotnet-install.sh
 
 # EF Core tools
 RUN dotnet tool install dotnet-ef --version 10.* --tool-path /opt/ef-tools/10.0
+RUN dotnet tool install dotnet-ef --version 11.* --tool-path /opt/ef-tools/11.0
 
 # MySQL client
 RUN apt-get update && apt-get install -y mysql-client && rm -rf /var/lib/apt/lists/*

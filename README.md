@@ -30,8 +30,8 @@ The image includes the following additional preinstalled tools compared to the b
 | Azure CLI                    | `az`             | Azure management CLI                         |
 | Kubernetes CLI               | `kubectl`        | Kubernetes cluster management tool           |
 | Helm                         | `helm`           | Kubernetes package manager                   |
-| .NET 10 SDK                  | `dotnet`         | .NET development SDK and runtime             |
-| EF Core Tools 10.x           | `dotnet-ef`      | Entity Framework Core migrations tool        |
+| .NET 10 and 11 SDK           | `dotnet`         | .NET development SDK and runtime             |
+| EF Core Tools 10.x and 11.x  | `dotnet-ef`      | Entity Framework Core migrations tool        |
 | MySQL client                 | `mysql`          | MySQL database CLI                           |
 | PostgreSQL client            | `psql`           | PostgreSQL database CLI                      |
 | SQL Server tools             | `sqlcmd`         | SQL Server command-line tools                |
